@@ -1,0 +1,1 @@
+![Entrance Counting Service UseCase](https://user-images.githubusercontent.com/77063888/199956346-c87a3e06-98ba-4740-a9a7-d727b36429eb.png)
