@@ -1,0 +1,1 @@
+![Entrance Counting Service ERD](https://user-images.githubusercontent.com/77063888/199956358-6ea2489f-b7ab-4e8d-8a9c-b97f41fca97b.png)
